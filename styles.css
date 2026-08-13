@@ -200,6 +200,13 @@ h1, h2, h3 {
   text-align: center;
 }
 
+.step__shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+
 .step__content {
   flex: 1;
   display: flex;
