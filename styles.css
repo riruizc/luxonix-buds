@@ -102,6 +102,104 @@ h1, h2, h3 {
   opacity: 0.6;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+/* ==========================================================================
+   PUERTA DEL CÓDIGO
+   ========================================================================== */
+
+.gate {
+  width: 100%;
+  max-width: 420px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.gate__label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.gate__input {
+  width: 100%;
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 16px 18px;
+  border: 2px solid var(--color-gray-mid);
+  border-radius: var(--radius);
+  background: var(--color-white);
+  color: var(--color-black);
+  transition: border-color 0.2s ease;
+}
+
+.gate__input::placeholder {
+  color: #b5b5b5;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+.gate__input:focus {
+  outline: none;
+  border-color: var(--color-blue);
+}
+
+.gate__button {
+  font: inherit;
+  font-weight: 800;
+  font-size: 1.05rem;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 100px;
+  background: var(--color-black);
+  color: var(--color-white);
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.gate__button:hover {
+  opacity: 0.85;
+}
+
+.gate__button:active {
+  transform: scale(0.99);
+}
+
+.gate__button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.gate__msg {
+  min-height: 1.5em;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-gray-text);
+}
+
+.gate__msg--error {
+  color: #c62828;
+}
+
+.gate__msg--ok {
+  color: #1b7f3b;
+}
+
+.gate__hint {
+  font-size: 0.85rem;
+  color: var(--color-gray-text);
+  text-align: center;
+}
+
 /* ==========================================================================
    DESCARGA (sección azul)
    ========================================================================== */
@@ -142,6 +240,37 @@ h1, h2, h3 {
 
 .download__button:active {
   transform: translateY(0) scale(0.99);
+}
+
+.download__button {
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.download__button:disabled {
+  opacity: 0.8;
+  cursor: wait;
+  transform: none;
+}
+
+.download__ok {
+  color: var(--color-white);
+  background: rgba(255, 255, 255, 0.18);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 6px 16px;
+  border-radius: 100px;
+}
+
+.download__error:empty {
+  display: none;
+}
+
+.download__error {
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: 0.95rem;
 }
 
 .download__meta {

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LUXONIX — Descarga la app para tus auriculares</title>
-<meta name="description" content="Descargá la app LUXONIX, instalala en tu Android y conectá tus auriculares en minutos.">
+<meta name="description" content="Descarga la app LUXONIX con tu código de activación, instálala en tu Android y conecta tus auriculares en minutos.">
 <link rel="icon" href="assets/logo-luxonix.png" type="image/png">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -15,17 +15,32 @@
     <div class="container hero__inner">
       <img src="assets/logo-luxonix.png" alt="LUXONIX" class="hero__logo">
       <h1 class="hero__title">La app para tus auriculares</h1>
-      <p class="hero__subtitle">Descargala, instalala y conectá tus auriculares en minutos.</p>
-      <a href="#descarga" class="hero__cta">Ir a la descarga ↓</a>
+      <p class="hero__subtitle">Ingresa tu código de activación para descargar la app y ver los pasos de instalación.</p>
+
+      <!-- PUERTA DEL CÓDIGO -->
+      <form class="gate" id="gate" novalidate>
+        <label for="codigo" class="gate__label">Código de activación</label>
+        <input id="codigo" name="codigo" class="gate__input" type="text"
+               autocomplete="off" autocapitalize="characters" autocorrect="off"
+               spellcheck="false" maxlength="40" placeholder="Ej: KX7M-4TRA" required>
+        <button type="submit" class="gate__button" id="gate-btn">Validar código</button>
+        <p class="gate__msg" id="gate-msg" role="status" aria-live="polite"></p>
+        <p class="gate__hint">Lo encuentras en el sticker de tu producto o en el mensaje de WhatsApp de tu compra.</p>
+      </form>
     </div>
   </header>
+
+  <!-- CONTENIDO QUE SE MUESTRA SOLO CON UN CÓDIGO VÁLIDO -->
+  <div id="contenido" hidden>
 
   <!-- DESCARGA (única sección azul) -->
   <section id="descarga" class="download">
     <div class="container download__inner">
-      <h2 class="download__title">Descargá la aplicación</h2>
-      <a href="https://github.com/riruizc/luxonix-buds/releases/download/v1.0/Galaxy.Wearable.apk" class="download__button" download>Descargar aplicación</a>
-      <p class="download__meta">Versión 1.0 · Compatible con Android 5.0 o superior</p>
+      <p class="download__ok" id="producto-ok">Código válido</p>
+      <h2 class="download__title">Descarga la aplicación</h2>
+      <button type="button" class="download__button" id="btn-descargar">Descargar aplicación</button>
+      <p class="download__error" id="descarga-msg" role="status" aria-live="polite"></p>
+      <p class="download__meta">Compatible con Android 5.0 o superior</p>
     </div>
   </section>
 
@@ -134,7 +149,7 @@
         <div class="step__shot"><img src="assets/conectar-5.png" alt="Paso 5: ingresar el código de validación" loading="lazy"></div>
         <div class="step__content">
           <span class="step__number">5</span>
-          <p class="step__text">Ingresa el código de validación que te enviamos por WhatsApp y toca "Validar código".</p>
+          <p class="step__text">Ingresa el mismo código de activación que usaste en esta página y toca "Validar código".</p>
         </div>
       </div>
 
@@ -148,6 +163,9 @@
 
     </div>
   </section>
+
+  </div>
+  <!-- FIN DEL CONTENIDO CON CÓDIGO -->
 
   <!-- FAQ -->
   <section class="faq" id="faq">
@@ -170,7 +188,7 @@
           <span class="accordion__icon">+</span>
         </button>
         <div class="accordion__panel">
-          <p>Te lo enviamos por WhatsApp cuando confirmas tu compra. Cada código funciona para un solo par de auriculares y un solo celular.</p>
+          <p>Viene en el sticker de tu producto o te lo enviamos por WhatsApp cuando confirmas tu compra. Cada código funciona para un solo par de auriculares y un solo celular.</p>
         </div>
       </div>
 
