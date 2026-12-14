@@ -540,3 +540,66 @@ h1, h2, h3 {
     width: 100%;
   }
 }
+
+/* Guía del sticker (dónde está el código) */
+.sticker-guia {
+  margin: 0 0 24px;
+  padding: 16px;
+  background: var(--color-gray-light);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.sticker-guia__titulo {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.sticker {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 12px;
+  align-items: center;
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 10px 12px;
+  background: var(--color-white);
+  border: 2px solid var(--color-black);
+  border-radius: 10px;
+  text-align: left;
+}
+.sticker__qr { width: 64px; height: 64px; display: block; }
+.sticker__datos { display: flex; flex-direction: column; gap: 4px; }
+.sticker__etiqueta { font-size: 12px; font-weight: 700; }
+.sticker__codigo {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border: 2px solid var(--color-black);
+  border-radius: 6px;
+  outline: 3px solid var(--color-blue);
+  outline-offset: 3px;
+  animation: resaltar 1.6s ease-in-out infinite;
+}
+.sticker__web {
+  grid-column: 1 / -1;
+  padding-top: 6px;
+  border-top: 1px solid var(--color-gray-mid);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+.sticker-guia__flecha {
+  margin: 12px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-blue);
+}
+@keyframes resaltar {
+  0%, 100% { outline-color: var(--color-blue); }
+  50% { outline-color: transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sticker__codigo { animation: none; }
+}

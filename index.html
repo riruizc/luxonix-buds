@@ -19,6 +19,22 @@
 
       <!-- PUERTA DEL CÓDIGO -->
       <form class="gate" id="gate" novalidate>
+        <div class="sticker-guia" aria-hidden="true">
+          <p class="sticker-guia__titulo">Busca este sticker en la caja de tu producto</p>
+          <div class="sticker">
+            <svg class="sticker__qr" viewBox="0 0 21 21" shape-rendering="crispEdges">
+              <path fill="#0a0a0a" d="M0 0h7v7H0zM14 0h7v7h-7zM0 14h7v7H0z"/>
+              <path fill="#fff" d="M1 1h5v5H1zM15 1h5v5h-5zM1 15h5v5H1z"/>
+              <path fill="#0a0a0a" d="M2 2h3v3H2zM16 2h3v3h-3zM2 16h3v3H2zM8 0h1v2H8zM10 1h2v1h-2zM9 3h2v2H9zM12 4h1v3h-1zM8 6h2v2H8zM0 8h2v1H0zM3 9h3v1H3zM7 9h2v2H7zM10 8h3v2h-3zM14 8h2v1h-2zM17 9h3v2h-3zM1 11h2v2H1zM5 11h1v2H5zM9 12h3v1H9zM13 11h2v3h-2zM16 12h1v2h-1zM18 13h3v1h-3zM8 14h2v2H8zM11 15h2v2h-2zM14 15h3v1h-3zM19 15h2v2h-2zM8 18h1v3H8zM10 18h3v1h-3zM15 17h2v2h-2zM12 20h2v1h-2zM17 20h3v1h-3z"/>
+            </svg>
+            <div class="sticker__datos">
+              <span class="sticker__etiqueta">TU CÓDIGO:</span>
+              <span class="sticker__codigo">XXXX-XXXX</span>
+            </div>
+            <span class="sticker__web">luxonix-buds.vercel.app</span>
+          </div>
+          <p class="sticker-guia__flecha">&darr; Escribe aquí abajo el código del recuadro</p>
+        </div>
         <label for="codigo" class="gate__label">Código de activación</label>
         <input id="codigo" name="codigo" class="gate__input" type="text"
                autocomplete="off" autocapitalize="characters" autocorrect="off"
